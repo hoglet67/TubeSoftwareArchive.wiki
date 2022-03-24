@@ -145,7 +145,7 @@ https://mdfs.net/Mirror/Archive/Acorn/ARMEval/
 * Norcroft C Compiler<br/>
 (v0.15) https://stardot.org.uk/forums/viewtopic.php?f=32&t=13419<br/>
 (v1.39) https://stardot.org.uk/forums/viewtopic.php?p=181810#p181810<br/>
-(v2.01A) (RobC has this, imaged from  Computer History Museum in California)<br/>
+(v2.01A) (this has appeared from somewhere<br/>
 (ANSI C Release 2) https://stardot.org.uk/forums/viewtopic.php?f=29&t=13979
 
 ## PDP-11
