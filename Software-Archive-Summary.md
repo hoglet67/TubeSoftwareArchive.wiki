@@ -3,9 +3,9 @@ Welcome to the TubeSoftwareArchive wiki!
 ## 6502 / 65816
 
 Development:
-* Acorn 65C102 Co Processor Support Disk<br/>
+* Acorn 65C102 Co Processor Support Disk (hibasic, hiedit, buffer)<br/>
 https://stardot.org.uk/forums/viewtopic.php?t=5146
-* Disk with various standard versions of BBC Basic, ClockSP, Sphere, etc.<br/>
+* Disk with various other standard versions of BBC Basic, ClockSP, Sphere, etc.<br/>
 (We'll need to create this...thoughts as to contents???)
 * 65816 Basic (the Communicator port)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=21159
