@@ -11,36 +11,61 @@ https://stardot.org.uk/forums/viewtopic.php?p=34090#p34090
 * Turbo MASM (maybe with MOS 1.20 Sources)<br/>
 https://github.com/stardot/AcornOS120
 * Dormann Tests<br/>
+https://github.com/hoglet67/6502_65C02_functional_tests/tree/master/beeb
 * BCD Tests<br/>
+https://github.com/hoglet67/AtomSoftwareArchive/tree/master/tests/clark
 * Econet File Server<br/>
+https://www.beebmaster.co.uk/Econet/Level3.html
 * Acornsoft C Compiler<br/>
 https://stardot.org.uk/forums/viewtopic.php?t=3361
 
 Games:
 
-* Acorn Tube Elite<br/>
+* Acorn Tube Elite (Co Pro Edition - SNG45)<br/>
+http://bbcmicro.co.uk/game.php?id=3471
+* Acorn Tube Elite (Enhanced Edition - SNG47)<br/>
+http://bbcmicro.co.uk/game.php?id=2088
+* Acorn Tube Elite (Executive Edition)<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=1&t=2015&p=13943
 * Acorn Chess<br/>
+http://bbcmicro.co.uk/game.php?id=924
 * Tube Adventures Disk<br/>
+(Hoglet's BITD disk that allows the Level 9 Adventures to use 80-column text)<br/>
+https://stardot.org.uk/forums/viewtopic.php?p=98176#p98176
 * PunyInform Ozmoo adventures<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=19975
 
 Other:
 
 * 6502 Life<br/>
+https://github.com/hoglet67/6502Life<br/>
+https://stardot.org.uk/forums/viewtopic.php?t=12010
 * Twin Head Demo<br/>
-* Project A Simulator (??)<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=64&t=22213
+* Project A Simulator<br/>
+(???)
 
 Office:
 
-* HiWordwise+<br/>
-* HiIntersheet<br/>
-* HiView<br/>
+* Hi Wordwise Plus<br/>
+https://stardot.org.uk/forums/viewtopic.php?p=130730#p130730<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=20226
+* Hi Inter-Sheet<br/>
+https://stardot.org.uk/forums/viewtopic.php?p=130730#p130730<br/>
+* Hi View<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=15945&p=218880&hilit=hiview#p218880
 
 CAD:
 
 * BitStik CAD (Acorn)<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=10082<br/>
+(can't find a copy of this)
 * NovaCAD (Technomatic)<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=32&t=23755<br/>
+(I think Nigel - Pernod - has this)
 * 3-D Graphics Development System (Honeyfold Software)<br/>
-https://stardot.org.uk/forums/viewtopic.php?f=2&t=8325
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=8325<br/>
+(can't find a copy of this)
 
 ## Z80
 
@@ -48,15 +73,20 @@ https://stardot.org.uk/forums/viewtopic.php?f=2&t=8325
 https://www.g7jjf.com/acornz80_disc_images.htm<br/>
 https://mdfs.net/Mirror/Image/AcornCPM/
 * Acorn CP/M Program Disks (set of 12)<br/>
+https://www.g7jjf.com/acornz80_disc_images.htm<br/>
+(These are made when you run through the full installation process)
 * Colossal Cave<br/>
+https://www.g7jjf.com/acornz80_disc_images.htm
 * Hitchhiker<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 * Planetfall<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 * Zork<br/>
+https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 * JGH Z80CMP1 (inc BBC Basic)<br/>
 https://mdfs.net/Mirror/Archive/JGH/
 * JGH Z80Utils<br/>
 https://mdfs.net/Mirror/Archive/JGH/
-
 
 ## 6809
 
@@ -90,6 +120,7 @@ https://mdfs.net/Mirror/Archive/Acorn/ARMEval/
 * PDP-11 BBC Basic<br/>
 https://mdfs.net/Software/PDP11/BBCBasic/
 * PDP-11 Pi Spigot
+https://github.com/hoglet67/pdp11pispigot/
 
 ## 32016
 
@@ -112,10 +143,14 @@ https://stardot.org.uk/forums/viewtopic.php?p=134189#p134189
 
 ## Native ARM
 
-* VDU Demos
-* Jan Vibe Demos
+Hoglet:
 
-Dudleysoft71
+* VDU Demos<br/>
+Include a selection from my test disks
+* Jan Vibe Demos<br/>
+Include a selection from https://github.com/hoglet67/jan_vibe_archive/
+
+Dudleysoft71:
 
 * DOOM (ADL disk)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=74&t=22776
@@ -143,11 +178,17 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=16514
 
 ## OPC
 
-- Demo Disk with various demos<br/>
+* Demo Disk for OPC6 with various demos<br/>
+https://github.com/revaldinho/opc/tree/master/opc6
+* Demo Disk for OPC7 with various demos<br/>
+https://github.com/revaldinho/opc/tree/master/opc7
 
 ## Ferranti F100
 
 * Demo Disk with Pi Spigot<br/>
+Actually, not sure this is possible yet, as we never implemented OSFILE in the ROM:<br/>
+https://github.com/hoglet67/PiTubeDirect/blob/master/src/f100/tuberom.S#L535<br/>
+Maybe just a !BOOT file to run *PI?
 
 ## Other
 
