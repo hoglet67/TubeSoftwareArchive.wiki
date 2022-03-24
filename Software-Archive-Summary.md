@@ -73,6 +73,8 @@ https://stardot.org.uk/forums/viewtopic.php?t=12010
 https://stardot.org.uk/forums/viewtopic.php?f=64&t=22213
 * Project A Simulator<br/>
 (???)
+* MEMC Simulator<br/>
+(???)
 
 Office:
 
@@ -88,7 +90,9 @@ CAD:
 
 * BitStik CAD (Acorn)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=10082<br/>
-(can't find a copy of this)
+(can't find a copy of this)<br/>
+(BitStick I version on BBCLives)<br/>
+(BitStick II version in MAME)<br/>
 * NovaCAD (Technomatic)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=32&t=23755<br/>
 (I think Nigel - Pernod - has this)
