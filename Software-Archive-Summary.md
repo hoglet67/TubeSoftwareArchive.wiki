@@ -1,4 +1,4 @@
-Welcome to the Hoglet's Tube Software Archive.
+Welcome to Hoglet's Tube Software Archive.
 
 Contents by Co Processor Type:
 - [6502 / 65816](#6502--65816)
