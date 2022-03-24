@@ -153,6 +153,8 @@ https://mdfs.net/Mirror/Archive/Acorn/ARMEval/
 (v1.39) https://stardot.org.uk/forums/viewtopic.php?p=181810#p181810<br/>
 (v2.01A) (this has appeared from somewhere<br/>
 (ANSI C Release 2) https://stardot.org.uk/forums/viewtopic.php?f=29&t=13979
+* Boydie posted some in archive submissions: https://stardot.org.uk/forums/search.php?keywords=acorn+black+thursday
+
 
 ## PDP-11
 
@@ -185,7 +187,7 @@ https://stardot.org.uk/forums/viewtopic.php?p=134189#p134189
 * GCAL/Tex/dvi2ps<br/>
 * Genix Source - Tape Image<br/>
 * Acorn App Note that lists PanOS software
-* Boydie posted some in archive submissions
+* Boydie posted some in archive submissions: https://stardot.org.uk/forums/search.php?keywords=acorn+black+thursday
 
 ## 68000
 
