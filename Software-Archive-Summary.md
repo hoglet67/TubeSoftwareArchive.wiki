@@ -75,7 +75,7 @@ https://stardot.org.uk/forums/viewtopic.php?f=2&t=20226
 * Hi Inter-Sheet<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=130730#p130730<br/>
 * Hi View<br/>
-https://stardot.org.uk/forums/viewtopic.php?f=2&t=15945&p=218880&hilit=hiview#p218880
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=15945
 
 CAD:
 
