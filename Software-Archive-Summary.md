@@ -169,6 +169,13 @@ https://stardot.org.uk/forums/viewtopic.php?p=165151#p165151
 https://stardot.org.uk/forums/viewtopic.php?p=165222#p165222
 * LinPack<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=134189#p134189
+* BCPL<br/>
+* Modula 2<br/>
+* Reduce<br/>
+* GCAL/Tex/dvi2ps<br/>
+* Genix Source - Tape Image<br/>
+* Acorn App Note that lists PanOS software
+* Boydie posted some in archive submissions
 
 ## 68000
 
