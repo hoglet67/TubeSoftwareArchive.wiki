@@ -139,6 +139,7 @@ https://stardot.org.uk/forums/viewtopic.php?p=183253#p183253
 * Acorn Master 512 System Disks (Set of 4)<br/>
 https://www.g7jjf.com/512_disc_images.htm<br/>
 https://mdfs.net/Mirror/Image/DOSPlus/
+* DOSPlus with Econet
 * Shareware<br/>
 http://www.cowsarenotpurple.co.uk/bbccomputer/master512/software.html
 
