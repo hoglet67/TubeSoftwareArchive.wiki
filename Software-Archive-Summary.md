@@ -54,7 +54,7 @@ http://bbcmicro.co.uk/game.php?id=924
 (Hoglet's BITD disk that allows the Level 9 Adventures to use 80-column text)<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=98176#p98176
 * PunyInform Ozmoo adventures<br/>
-https://stardot.org.uk/forums/viewtopic.php?f=2&t=19975
+https://stardot.org.uk/forums/viewtopic.php?f=2&t=19975<br/>
 (Need to select the adventures to include, likely one disk per adventure)
 
 Other:
