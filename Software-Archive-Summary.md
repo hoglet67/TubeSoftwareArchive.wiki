@@ -9,8 +9,10 @@ https://www.ebay.co.uk/itm/255397969231?hash=item3b76e7bd4f:g:ZywAAOSwEV1hJKqS
 (We'll need to create this...thoughts as to contents???)
 * 65816 Basic (the Communicator port)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=21159
-* 65816 Basic (the John Kortink port)<br/>
-https://mdfs.net/Software/BBCBasic/65816/
+* 65816 Basic (the John Kortink port, called HIBASIC_816)<br/>
+https://mdfs.net/Software/BBCBasic/65816/<br/>
+https://guides.zeridajh.org/ReCo6502/Documentation/Software/software.html<br/>
+https://www.zeridajh.org/hardware/reco6502/downloads/reco6502_122.zip
 * 6502 Development Package (MASM)<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=34090#p34090
 * Turbo MASM (maybe with MOS 1.20 Sources)<br/>
