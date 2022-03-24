@@ -4,7 +4,7 @@ Welcome to the TubeSoftwareArchive wiki!
 
 Development:
 * Acorn 65C102 Co Processor Support Disk<br/>
-https://www.ebay.co.uk/itm/255397969231?hash=item3b76e7bd4f:g:ZywAAOSwEV1hJKqS
+https://stardot.org.uk/forums/viewtopic.php?t=5146
 * Disk with various standard versions of BBC Basic, ClockSP, Sphere, etc.<br/>
 (We'll need to create this...thoughts as to contents???)
 * 65816 Basic (the Communicator port)<br/>
