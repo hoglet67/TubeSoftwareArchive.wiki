@@ -23,14 +23,16 @@ https://stardot.org.uk/forums/viewtopic.php?t=5146
 (We'll need to create this...thoughts as to contents???)
 * 65816 Basic (the Communicator port)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=21159
-(BAS816D, ran only on Kortink 816 (?), PAGE=&30600, HIMEM=&60000, crashed several times 
+(BAS816D PAGE=&30600, HIMEM=&60000, includes 816 assembler)<br/>
+(On Kortink 816: errors cause hard-crash of B-Em)<br/>
+(On Dossy 816: more stable, but needs 0.03 client ROM to work)<br/>
 * 65816 Basic (the John Kortink port, called HIBASIC_816)<br/>
 https://mdfs.net/Software/BBCBasic/65816/<br/>
 https://guides.zeridajh.org/ReCo6502/Documentation/Software/software.html<br/>
 https://www.zeridajh.org/hardware/reco6502/downloads/reco6502_122.zip
 (BAS128P = Patched version of Acorn BAS128)<br/>
 (HIBASIC_02 = 02 or 816)<br/>
-(HIBASIC_816 = 816 only, PAGE=&800, HIMEM=&b800, 448KB of extra data space usable by DIM EXT)<br/>
+(HIBASIC_816 = 816 only, PAGE=&800, HIMEM=&b800, 448KB of extra data space usable by DIM EXT), doesn't include 816 assembler<br/>
 * 6502 Development Package (MASM)<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=34090#p34090
 * Turbo MASM (maybe with MOS 1.20 Sources)<br/>
