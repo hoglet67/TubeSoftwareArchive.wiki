@@ -41,6 +41,7 @@ http://bbcmicro.co.uk/game.php?id=924
 https://stardot.org.uk/forums/viewtopic.php?p=98176#p98176
 * PunyInform Ozmoo adventures<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=19975
+(Need to select the adventures to include, likely one disk per adventure)
 
 Other:
 
