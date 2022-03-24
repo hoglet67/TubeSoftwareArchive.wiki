@@ -1,18 +1,17 @@
 Welcome to the TubeSoftwareArchive wiki!
 
-- [6502 / 65816](#6502---65816)
+- [6502 / 65816](#6502--65816)
 - [Z80](#Z80)
 - [6809](#6809)
 - [80x86](#80x86)
-- [ARM]()
-- [PDP-11]()
-- [32016]()
-- [68000]()
-- [Native ARM]()
-- [Ferranti F100]()
-- [OPC]()
-- [Other]()
-
+- [ARM](#ARM)
+- [PDP-11](#PDP-11)
+- [32016](#32016)
+- [68000](#68000)
+- [Native ARM](#Native-ARM)
+- [OPC](#OPC)
+- [Ferranti F100](#Ferranti-F100)
+- [Other](#Other)
 
 ## 6502 / 65816
 
