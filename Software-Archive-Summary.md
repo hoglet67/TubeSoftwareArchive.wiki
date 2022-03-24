@@ -122,6 +122,9 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 https://mdfs.net/Mirror/Archive/JGH/
 * JGH Z80Utils<br/>
 https://mdfs.net/Mirror/Archive/JGH/
+* Double Density CPM from Slogger (using Opus DDOS)
+* Z80 Winchester Utility Disk
+
 
 ## 6809
 
