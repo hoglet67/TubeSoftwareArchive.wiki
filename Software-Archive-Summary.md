@@ -105,7 +105,7 @@ https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
 * Zork<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=6727
-* JGH Z80CMP1 (inc BBC Basic)<br/>
+* JGH Z80CPM1 (inc BBC Basic)<br/>
 https://mdfs.net/Mirror/Archive/JGH/
 * JGH Z80Utils<br/>
 https://mdfs.net/Mirror/Archive/JGH/
