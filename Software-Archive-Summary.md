@@ -46,7 +46,7 @@ https://github.com/hoglet67/AtomSoftwareArchive/tree/master/tests/clark
 https://www.beebmaster.co.uk/Econet/Level3.html
 * Acornsoft C Compiler<br/>
 https://stardot.org.uk/forums/viewtopic.php?t=3361
-* Acornsoft and TDI<br/>
+* Acornsoft P System<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=13909
 
 Games:
