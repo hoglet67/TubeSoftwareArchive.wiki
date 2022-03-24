@@ -3,9 +3,14 @@ Welcome to the TubeSoftwareArchive wiki!
 ## 6502 / 65816
 
 Development:
-
-* Disk with various versions of BBC Basic, ClockSP, Sphere, etc.<br/>
+* Acorn 65C102 Co Processor Support Disk<br/>
+https://www.ebay.co.uk/itm/255397969231?hash=item3b76e7bd4f:g:ZywAAOSwEV1hJKqS
+* Disk with various standard versions of BBC Basic, ClockSP, Sphere, etc.<br/>
+(We'll need to create this...thoughts as to contents???)
+* 65816 Basic (the Communicator port)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=21159
+* 65816 Basic (the John Kortink port)<br/>
+https://mdfs.net/Software/BBCBasic/65816/
 * 6502 Development Package (MASM)<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=34090#p34090
 * Turbo MASM (maybe with MOS 1.20 Sources)<br/>
@@ -143,8 +148,10 @@ https://stardot.org.uk/forums/viewtopic.php?p=134189#p134189
 
 ## Native ARM
 
-Hoglet:
-
+* Support disk with various versions of ARM Basic V</br>
+(e.g. John Kortink's versions that allow cross-assembly to 6502/65C02/65C816/6809)<br/>
+https://www.zeridajh.org/software/basic6502/index.html<br/>
+https://www.zeridajh.org/software/basic6809/index.html
 * VDU Demos<br/>
 Include a selection from my test disks
 * Jan Vibe Demos<br/>
