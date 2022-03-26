@@ -23,19 +23,24 @@ Development:
 https://stardot.org.uk/forums/viewtopic.php?t=5146
 * Disk with various other standard versions of BBC Basic, ClockSP, Sphere, etc.<br/>
 (We'll need to create this...thoughts as to contents???)
-* 65816 Basic (the Dominic Beesley port of Communicator BASIC)<br/>
+* the Dominic Beesley port of Communicator BASIC for the 65816<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=21159<br/>
-(BAS816D PAGE=&30600, HIMEM=&60000, includes 816 assembler)<br/>
-(On Kortink 816: errors cause hard-crash of B-Em)<br/>
-(On Dossy 816: more stable, but needs 0.03 client ROM to work)<br/>
-* 65816 Basic (the John Kortink port of BASIC 4r32, called HIBASIC_816)<br/>
+BAS816D PAGE=&30600, HIMEM=&60000, includes 816 assembler<br/>
+On Kortink 816: errors cause hard-crash of B-Em<br/>
+On Dossy 816: more stable, but needs 0.03 client ROM to work<br/>
+* the John Kortink port of BASIC 4r32 for the 65816<br/>
 https://mdfs.net/Software/BBCBasic/65816/<br/>
 https://guides.zeridajh.org/ReCo6502/Documentation/Software/software.html<br/>
 https://www.zeridajh.org/hardware/reco6502/downloads/reco6502_122.zip<br/>
 https://www.zeridajh.org/articles/me_various_sources/<br/>
-(BAS128P = Patched version of Acorn BAS128)<br/>
-(HIBASIC_02 = 02 or 816)<br/>
-(HIBASIC_816 = 816 only, PAGE=&800, HIMEM=&b800, 448KB of extra data space usable by DIM EXT), doesn't include 816 assembler<br/>
+HIBASIC_02 = 02 or 816, PAGE=&800, HIMEM=&B000, 224KB of extra data space useable by DIM EXT<br/>
+HIBASIC_816 = 816 only, PAGE=&800, HIMEM=&B800, 448KB of extra data space useable by DIM EXT<br/>
+Neither include an 816 assembler, just the stanard 65C02 assembler from Basic 4
+* the John Kortink port of BAS128 for the ReCo (6502 or 65816)<br/>
+BAS128P = Patched version of Acorn BAS128<br/>
+Gives a 64KB combined program/data space<br/>
+Assembler is 6502 only
+Uses ReCo specific banked memory, controlled via registers at &FEF0
 * 6502 Development Package (MASM)<br/>
 https://stardot.org.uk/forums/viewtopic.php?p=34090#p34090
 * Turbo MASM (maybe with MOS 1.20 Sources)<br/>
