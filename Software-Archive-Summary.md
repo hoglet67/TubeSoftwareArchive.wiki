@@ -1,5 +1,7 @@
 Welcome to Hoglet's Tube Software Archive.
 
+This page is a "work in progress" and is mostly a scopeing exercise at the moment.
+
 Contents by Co Processor Type:
 - [6502 / 65816](#6502--65816)
 - [Z80](#Z80)
