@@ -99,12 +99,10 @@ CAD:
 
 * BitStik CAD (Acorn)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=3&t=10082<br/>
-(can't find a copy of this)<br/>
 (BitStick I version on BBCLives)<br/>
-(BitStick II version in MAME)<br/>
+(BitStick I & II versions in MAME)<br/>
 * NovaCAD (Technomatic)<br/>
-https://stardot.org.uk/forums/viewtopic.php?f=32&t=23755<br/>
-(I think Nigel - Pernod - has this)
+https://stardot.org.uk/forums/viewtopic.php?f=32&t=24513
 * 3-D Graphics Development System (Honeyfold Software)<br/>
 https://stardot.org.uk/forums/viewtopic.php?f=2&t=8325<br/>
 (can't find a copy of this)
